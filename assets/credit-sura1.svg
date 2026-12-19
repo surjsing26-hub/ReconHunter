@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 110" width="760" height="110" role="img" aria-label="Credit to sura-1">
+  <defs>
+    <linearGradient id="creditBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#090D1A"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#E879F9;#4ADE80;#22D3EE" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#E879F9">
+        <animate attributeName="stop-color" values="#E879F9;#4ADE80;#22D3EE;#E879F9" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#4ADE80">
+        <animate attributeName="stop-color" values="#4ADE80;#22D3EE;#E879F9;#4ADE80" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="3" y="3" width="754" height="104" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="3" y="3" width="754" height="104" rx="14" fill="url(#creditBg)"/>
+  <g clip-path="url(#pillClip)">
+    <!-- Shimmer sweep -->
+    <rect x="-180" y="3" width="180" height="104" fill="#22D3EE" opacity="0.06">
+      <animate attributeName="x" from="-180" to="760" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="3" y="3" width="754" height="104" rx="14" fill="none" stroke="url(#neonLine)" stroke-width="2"/>
+
+  <!-- Pulse dot -->
+  <circle cx="42" cy="55" r="6" fill="#4ADE80">
+    <animate attributeName="r" values="4.5;7;4.5" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="64" y="48" font-family="'Consolas', 'Courier New', monospace" font-size="14" fill="#94A3B8">
+    $ whoami  //  AUTHOR &amp; MAINTAINER
+  </text>
+
+  <text x="64" y="80" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="800" fill="url(#neonLine)">
+    Crafted by sura-1
+  </text>
+
+  <!-- Blinking terminal cursor -->
+  <rect x="320" y="59" width="11" height="22" rx="2" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- GitHub handle pill -->
+  <rect x="530" y="36" width="200" height="38" rx="19" fill="#0F172A" stroke="#22D3EE" stroke-width="1.3"/>
+  <text x="630" y="60" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="14" font-weight="700" fill="#E2E8F0">
+    github.com/sura-1
+  </text>
+</svg>

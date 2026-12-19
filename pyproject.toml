@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reconhunter"
+version = "0.1.0"
+description = "Scope-safe bug bounty reconnaissance orchestrator for WSL and Linux"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "sura-1" }]
+keywords = [
+    "bug-bounty",
+    "reconnaissance",
+    "security",
+    "javascript-analysis",
+    "subdomains",
+    "attack-surface",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+reconhunter = "reconhunter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sura-1/ReconHunter"
+Repository = "https://github.com/sura-1/ReconHunter"
+Issues = "https://github.com/sura-1/ReconHunter/issues"
+
+[tool.setuptools.packages.find]
+include = ["reconhunter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
